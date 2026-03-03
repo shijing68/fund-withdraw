@@ -1,0 +1,17 @@
+{
+  "name": "fund-withdrawal-system",
+  "version": "1.0.0",
+  "description": "资金提取申请系统 - 前台表单 + 后台管理",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "pdfkit": "^0.14.0",
+    "uuid": "^9.0.0"
+  }
+}
